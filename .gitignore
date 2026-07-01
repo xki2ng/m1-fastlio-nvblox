@@ -1,0 +1,16 @@
+build/
+install/
+log/
+logs/
+__pycache__/
+*.pyc
+*.o
+*.so
+*.a
+*.bak
+*.backup
+*.swp
+_deps/
+*.gif
+*.png
+node_modules/
