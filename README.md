@@ -61,7 +61,6 @@ ros2 run nvblox_fastlio_bridge nvblox_fastlio_node \
 
 ## 关键修改
 
-- `preprocess.h`: `PCL_ADD_POINT4D` → `float x,y,z` (Airy96紧凑布局)
 - `CMakeLists.txt`: CUDA 12.8→12.6, 路径适配
 - `CMakeLists.txt`: 禁用 executables/torch/benchmark
 - `stdgpu.cmake`: 使用本地源码 + CUDA 12.6 patches
